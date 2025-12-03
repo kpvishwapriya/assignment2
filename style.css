@@ -1,0 +1,33 @@
+*
+{
+    margin-left: 5px;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    /* background-image:url(rajesh\ bw.png); */
+    /* background-image: linear-gradient(); */
+     
+}
+body
+{
+    background-color: rgb(233, 223, 242);
+    color: brown;
+    }
+header h1,h2
+{
+    text-align: center;
+    /* text-decoration:underline */
+
+
+}
+header h2{
+    text-decoration: underline;
+}
+label
+{
+    display: block;
+}
+form
+{
+    border: 5px solid rgb(236, 7, 7)
+    width: 50%;
+}
